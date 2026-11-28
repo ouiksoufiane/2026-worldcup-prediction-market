@@ -16,7 +16,7 @@
     },
     "historical_note": "Historical seed restricted to OUT-FROM-START cases that are publicly documented. Partial absences (injuries mid-tournament) are noted but excluded from calibration to keep the signal clean.",
     "compiled_at": "2026-05-17",
-    "current_updated_at": "2026-11-27T18:39:51.466Z",
+    "current_updated_at": "2026-11-28T17:19:42.433Z",
     "current_source": "transfermarkt squad pages (injury flag)"
   },
   "historical": {
@@ -277,20 +277,6 @@
         "minutes_qual": 0,
         "market_value_mil": 0.175,
         "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Amirhossein Hosseinzadeh",
-        "position": "ATT",
-        "minutes_qual": 0,
-        "market_value_mil": 2.2,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Kasra Taheri",
-        "position": "ATT",
-        "minutes_qual": 0,
-        "market_value_mil": 0.5,
-        "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "IRQ": [],
@@ -315,16 +301,17 @@
         "minutes_qual": 0,
         "market_value_mil": 75,
         "reason": "Injured (flagged by transfermarkt)"
-      },
+      }
+    ],
+    "NOR": [
       {
-        "player": "Mexx Meerdink",
-        "position": "ATT",
+        "player": "Leo Østigård",
+        "position": "CB",
         "minutes_qual": 0,
         "market_value_mil": 13,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "NOR": [],
     "NZL": [],
     "PAN": [
       {
@@ -348,7 +335,15 @@
     ],
     "RSA": [],
     "SCO": [],
-    "SEN": [],
+    "SEN": [
+      {
+        "player": "Lamine Sy",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 2.5,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "SUI": [],
     "SWE": [
       {
