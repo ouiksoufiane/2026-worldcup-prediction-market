@@ -16,7 +16,7 @@
     },
     "historical_note": "Historical seed restricted to OUT-FROM-START cases that are publicly documented. Partial absences (injuries mid-tournament) are noted but excluded from calibration to keep the signal clean.",
     "compiled_at": "2026-05-17",
-    "current_updated_at": "2026-12-20T15:02:27.885Z",
+    "current_updated_at": "2026-12-21T18:31:44.501Z",
     "current_source": "transfermarkt squad pages (injury flag)"
   },
   "historical": {
@@ -87,27 +87,94 @@
     }
   },
   "current": {
-    "ALG": [],
-    "ARG": [],
+    "ALG": [
+      {
+        "player": "Ramy Bensebaini",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 6,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Mounsef Bakrar",
+        "position": "ATT",
+        "minutes_qual": 0,
+        "market_value_mil": 3,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "ARG": [
+      {
+        "player": "Lisandro Martínez",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 35,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Aarón Anselmino",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 10,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "AUS": [
       {
         "player": "Eli Adams",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 0.65,
+        "market_value_mil": 0.6,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "AUT": [],
-    "BEL": [],
-    "BIH": [
+    "AUT": [
       {
-        "player": "Kerim Alajbegović",
-        "position": "WG",
+        "player": "Lukas Jungwirth",
+        "position": "GK",
+        "minutes_qual": 0,
+        "market_value_mil": 4,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Konrad Laimer",
+        "position": "FB",
         "minutes_qual": 0,
         "market_value_mil": 32,
         "reason": "Injured (flagged by transfermarkt)"
       },
+      {
+        "player": "Nicolas Seiwald",
+        "position": "DM",
+        "minutes_qual": 0,
+        "market_value_mil": 22,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Yanik Spalt",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 10,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "BEL": [
+      {
+        "player": "Kevin De Bruyne",
+        "position": "AM",
+        "minutes_qual": 0,
+        "market_value_mil": 8,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Leandro Trossard",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 15,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "BIH": [
       {
         "player": "Haris Tabaković",
         "position": "ATT",
@@ -118,8 +185,22 @@
     ],
     "BRA": [
       {
-        "player": "Endrick",
-        "position": "ATT",
+        "player": "Arthur Dias",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 22,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Carlos Augusto",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 23,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Wesley",
+        "position": "FB",
         "minutes_qual": 0,
         "market_value_mil": 40,
         "reason": "Injured (flagged by transfermarkt)"
@@ -127,38 +208,38 @@
     ],
     "CAN": [
       {
-        "player": "Alphonso Davies",
-        "position": "FB",
-        "minutes_qual": 0,
-        "market_value_mil": 45,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Nathan Saliba",
         "position": "CM",
         "minutes_qual": 0,
         "market_value_mil": 15,
         "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Tajon Buchanan",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 18,
+        "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "CIV": [
       {
-        "player": "Yahia Fofana",
-        "position": "GK",
-        "minutes_qual": 0,
-        "market_value_mil": 6,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Malick Yalcouyé",
         "position": "CM",
         "minutes_qual": 0,
-        "market_value_mil": 22,
+        "market_value_mil": 25,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "COD": [],
     "COL": [
+      {
+        "player": "Juan Cabal",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 7,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
       {
         "player": "Gustavo Puerta",
         "position": "CM",
@@ -167,17 +248,53 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "CPV": [],
+    "CPV": [
+      {
+        "player": "Hélio Varela",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 3.2,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Leandro Livramento Andrad",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 4,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "CRO": [
+      {
+        "player": "Marin Soticek",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 3,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
       {
         "player": "Ivan Perisic",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 1.2,
+        "market_value_mil": 1,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "CUW": [
+      {
+        "player": "Juriën Gaari",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 0.325,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Nicky Souren",
+        "position": "DM",
+        "minutes_qual": 0,
+        "market_value_mil": 0.6,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
       {
         "player": "Jeremy Antonisse",
         "position": "WG",
@@ -189,30 +306,51 @@
     "CZE": [],
     "ECU": [
       {
+        "player": "Pervis Estupiñán",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 12,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
         "player": "Keny Arroyo",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 12,
+        "market_value_mil": 14,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Gonzalo Plata",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 8,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "John Yeboah",
+        "position": "AM",
+        "minutes_qual": 0,
+        "market_value_mil": 5.5,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "EGY": [
       {
-        "player": "Mohamed El Shenawy",
-        "position": "GK",
-        "minutes_qual": 0,
-        "market_value_mil": 0.4,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Hamza Abdelkarim",
         "position": "ATT",
         "minutes_qual": 0,
-        "market_value_mil": 8,
+        "market_value_mil": 10,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "ENG": [
+      {
+        "player": "Josh King",
+        "position": "AM",
+        "minutes_qual": 0,
+        "market_value_mil": 50,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
       {
         "player": "Harry Kane",
         "position": "ATT",
@@ -223,40 +361,47 @@
     ],
     "ESP": [
       {
-        "player": "David Raya",
-        "position": "GK",
+        "player": "Dean Huijsen",
+        "position": "CB",
         "minutes_qual": 0,
-        "market_value_mil": 30,
+        "market_value_mil": 60,
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
-        "player": "Martín Zubimendi",
-        "position": "DM",
-        "minutes_qual": 0,
-        "market_value_mil": 65,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Víctor Muñoz",
+        "player": "Álex Baena",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 40,
+        "market_value_mil": 55,
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
         "player": "Lamine Yamal",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 220,
+        "market_value_mil": 250,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "FRA": [
       {
-        "player": "Michael Olise",
-        "position": "WG",
+        "player": "Leny Yoro",
+        "position": "CB",
         "minutes_qual": 0,
-        "market_value_mil": 180,
+        "market_value_mil": 40,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Andy Diouf",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 30,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Adrien Rabiot",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 18,
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
@@ -267,63 +412,174 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "GER": [],
-    "GHA": [],
-    "HAI": [],
-    "IRN": [
+    "GER": [
       {
-        "player": "Amirhossein Farsi",
+        "player": "Marc ter Stegen",
+        "position": "GK",
+        "minutes_qual": 0,
+        "market_value_mil": 4,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Derry Scherhant",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 0.175,
+        "market_value_mil": 30,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "GHA": [
+      {
+        "player": "Lawrence Ati Zigi",
+        "position": "GK",
+        "minutes_qual": 0,
+        "market_value_mil": 1.5,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Daniel-Kofi Kyereh",
+        "position": "AM",
+        "minutes_qual": 0,
+        "market_value_mil": 0.5,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "HAI": [
+      {
+        "player": "François Dulysse",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 0.2,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "IRN": [
+      {
+        "player": "Hossein Goudarzi",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 0.75,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Saeed Ezatolahi",
+        "position": "DM",
+        "minutes_qual": 0,
+        "market_value_mil": 2,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Amirmohammad Razzaghinia",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 1.7,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "IRQ": [],
     "JOR": [],
-    "JPN": [],
-    "KOR": [],
-    "KSA": [
+    "JPN": [
       {
-        "player": "Sultan Mandash",
-        "position": "WG",
+        "player": "Kaishu Sano",
+        "position": "DM",
         "minutes_qual": 0,
-        "market_value_mil": 0.35,
+        "market_value_mil": 30,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Koki Ogawa",
+        "position": "ATT",
+        "minutes_qual": 0,
+        "market_value_mil": 1.7,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "MAR": [],
+    "KOR": [],
+    "KSA": [
+      {
+        "player": "Abdulelah Al-Amri",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 1.5,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Nawaf Boushal",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 1.6,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "MAR": [
+      {
+        "player": "Alaa Bellaarouch",
+        "position": "GK",
+        "minutes_qual": 0,
+        "market_value_mil": 0.85,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Ayoub Oufkir",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 6,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "MEX": [],
     "NED": [
       {
-        "player": "Cody Gakpo",
-        "position": "WG",
+        "player": "Frenkie de Jong",
+        "position": "CM",
         "minutes_qual": 0,
-        "market_value_mil": 75,
+        "market_value_mil": 20,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "NOR": [
       {
-        "player": "Leo Østigård",
-        "position": "CB",
+        "player": "Oscar Bobb",
+        "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 13,
+        "market_value_mil": 35,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "NZL": [],
-    "PAN": [
+    "NZL": [
       {
-        "player": "Andrés Andrade",
+        "player": "Nando Pijnaker",
         "position": "CB",
         "minutes_qual": 0,
-        "market_value_mil": 3,
+        "market_value_mil": 0.4,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Liam Gillion",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 0.3,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Chris Wood",
+        "position": "ATT",
+        "minutes_qual": 0,
+        "market_value_mil": 2.5,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
+    "PAN": [],
     "PAR": [],
-    "POR": [],
+    "POR": [
+      {
+        "player": "Renato Veiga",
+        "position": "CB",
+        "minutes_qual": 0,
+        "market_value_mil": 35,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "QAT": [
       {
         "player": "Pedro Miguel",
@@ -331,62 +587,106 @@
         "minutes_qual": 0,
         "market_value_mil": 0.15,
         "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Akram Afif",
+        "position": "WG",
+        "minutes_qual": 0,
+        "market_value_mil": 8,
+        "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "RSA": [],
-    "SCO": [],
-    "SEN": [
+    "RSA": [
       {
-        "player": "Lamine Sy",
-        "position": "FB",
+        "player": "Tashreeq Matthews",
+        "position": "WG",
         "minutes_qual": 0,
         "market_value_mil": 2.5,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "SUI": [],
-    "SWE": [
+    "SCO": [
       {
-        "player": "Victor Lindelöf",
+        "player": "David Bates",
         "position": "CB",
         "minutes_qual": 0,
-        "market_value_mil": 5,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
-    "TUN": [
-      {
-        "player": "Aymen Dahmen",
-        "position": "GK",
-        "minutes_qual": 0,
-        "market_value_mil": 0.8,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
-    "TUR": [
-      {
-        "player": "Hakan Çalhanoğlu",
-        "position": "DM",
-        "minutes_qual": 0,
-        "market_value_mil": 16,
+        "market_value_mil": 1.5,
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
-        "player": "Deniz Gül",
-        "position": "ATT",
+        "player": "Aaron Hickey",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 20,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Lewis Ferguson",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 14,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "SEN": [
+      {
+        "player": "Lamine Sy",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 4,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "SUI": [
+      {
+        "player": "Gregor Kobel",
+        "position": "GK",
+        "minutes_qual": 0,
+        "market_value_mil": 40,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Sascha Britschgi",
+        "position": "FB",
         "minutes_qual": 0,
         "market_value_mil": 10,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "URU": [],
+    "SWE": [
+      {
+        "player": "Genesis Antwi",
+        "position": "FB",
+        "minutes_qual": 0,
+        "market_value_mil": 5,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
+        "player": "Hugo Larsson",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 20,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
+    "TUN": [],
+    "TUR": [],
+    "URU": [
+      {
+        "player": "Lucas Torreira",
+        "position": "DM",
+        "minutes_qual": 0,
+        "market_value_mil": 9,
+        "reason": "Injured (flagged by transfermarkt)"
+      }
+    ],
     "USA": [],
     "UZB": [
       {
         "player": "Abbosbek Fayzullaev",
         "position": "WG",
         "minutes_qual": 0,
-        "market_value_mil": 7,
+        "market_value_mil": 6,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ]
